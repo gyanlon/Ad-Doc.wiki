@@ -1,4 +1,3 @@
-Welcome to the Ad-Doc wiki!
 import java.io.IOException;
 import java.util.Hashtable;
 
@@ -14,11 +13,11 @@ import com.ibm.mq.MQQueueManager;
 @SuppressWarnings("deprecation")
 public class MQDemo {
 	public static int port = 1414;
-	public static String hostname = "192.168.175.12";
-	public static String channel = "SVRCONN_GW";
+	public static String hostname = "192.168.175.128";
+	public static String channel = "SVRCONN_GW_OUT";
 	public static String qManager = "A001_OUT";
-	public static String inputQName = "SERVICE.REQUEST.OUT";
-	public static String outputQName = "SERVICE.REQUEST.OUT";
+	public static String inputQName = "SERVICE.REQUEST.OUT.B002CFE";
+	public static String outputQName = "SERVICE.REQUEST.OUT.B002CFE";
 
 	public static void main(String[] args) {
 
